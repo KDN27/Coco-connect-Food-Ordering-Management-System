@@ -6,7 +6,7 @@ A web-based multi-vendor e-commerce marketplace and local product discovery plat
 
 ## Overview
 
-CocoConnect streamlines product discovery, merchant onboarding, online ordering, and marketplace oversight for coconut-derived goods. The application is built with an **Object-Oriented PHP** layered architecture (`Contracts`, `Core`, `Models`, `Policies`, `Repositories`, `Services`, `Controllers`, and `Views`), MySQL, HTML/CSS, and JavaScript.
+CocoConnect streamlines product discovery, merchant onboarding, online ordering, and marketplace oversight for coconut-derived goods. The application is built with an **Object-Oriented PHP** layered architecture (`Contracts`, `Core`, `Models`, `Policies`, `Repositories`, `Services`, `Controllers`, and `Views`), MySQL, HTML/CSS.
 
 ---
 
